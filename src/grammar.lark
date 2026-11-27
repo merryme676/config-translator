@@ -7,11 +7,11 @@ eval_stmt: "!{" NAME "}"
 
 ?value: NUMBER | STRING | array
 
-array: "#(" [value ("," value)*] ")"
+array: "#" "(" [value ("," value)*] ")"
 
 NAME: /[a-z]+/
 NUMBER: /\d*\.\d+/
-STRING: /\[\[.*?\]\]/
+STRING: "[[" /[^\]]+/ "]]"
 
 %import common.WS
 %ignore WS

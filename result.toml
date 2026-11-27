@@ -1,2 +1,2 @@
-host = "localhost"
+hosts = ["localhost", "127.0.0.1"]
 port = 5432.0
