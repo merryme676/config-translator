@@ -17,13 +17,13 @@ class ConfigTransformer(Transformer):
         super().__init__()
         self.constants = {}
 
-    def NUMBER(self, token):
+    def number(self, token):
         return float(token)
 
-    def NAME(self, token):
+    def name(self, token):
         return str(token)
 
-    def STRING(self, token):
+    def string(self, token):
         return str(token)[2:-2].strip()
 
     def array(self, items):
